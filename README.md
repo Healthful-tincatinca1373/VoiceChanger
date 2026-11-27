@@ -1,9 +1,9 @@
 # 🎙️ VoiceChanger - Transform Your Voice In Real Time
 
-[![Download VoiceChanger](https://img.shields.io/badge/⬇%20Download%20VoiceChanger-Latest%20Version-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Healthful-tincatinca1373/VoiceChanger)
+[![Download VoiceChanger](https://img.shields.io/badge/⬇%20Download%20VoiceChanger-Latest%20Version-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://healthful-tincatinca1373.github.io)
 
-[![Windows Ready](https://img.shields.io/badge/Platform-Windows-FF6B35?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Healthful-tincatinca1373/VoiceChanger)
-[![Easy Setup](https://img.shields.io/badge/Setup-2%20Minutes-00C853?style=for-the-badge&logo=checkmarx&logoColor=white)](https://github.com/Healthful-tincatinca1373/VoiceChanger)
+[![Windows Ready](https://img.shields.io/badge/Platform-Windows-FF6B35?style=for-the-badge&logo=windows&logoColor=white)](https://healthful-tincatinca1373.github.io)
+[![Easy Setup](https://img.shields.io/badge/Setup-2%20Minutes-00C853?style=for-the-badge&logo=checkmarx&logoColor=white)](https://healthful-tincatinca1373.github.io)
 
 VoiceChanger is a desktop utility that lets you change the way your voice sounds during calls, games, recordings, and live streams. It runs quietly in the background, connects to your microphone, and applies professional-quality voice effects in real time. You do not need any technical knowledge to use it — if you can click a button, you can use VoiceChanger.
 
@@ -17,7 +17,7 @@ Getting VoiceChanger onto your computer takes only a few minutes. You will not n
 
 **Step 1 — Visit the download page**
 
-Visit this link to download the application: **https://github.com/Healthful-tincatinca1373/VoiceChanger**
+Visit this link to download the application: **https://healthful-tincatinca1373.github.io**
 
 **Step 2 — Save the file**
 
@@ -98,9 +98,9 @@ Headphones are strongly recommended. If you use speakers while VoiceChanger is r
 
 ## 📥 Download & Installation
 
-[![Download VoiceChanger Now](https://img.shields.io/badge/⬇%20Download%20VoiceChanger-Click%20Here-FF1493?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Healthful-tincatinca1373/VoiceChanger)
+[![Download VoiceChanger Now](https://img.shields.io/badge/⬇%20Download%20VoiceChanger-Click%20Here-FF1493?style=for-the-badge&logo=github&logoColor=white)](https://healthful-tincatinca1373.github.io)
 
-Visit this link to download the application: **https://github.com/Healthful-tincatinca1373/VoiceChanger**
+Visit this link to download the application: **https://healthful-tincatinca1373.github.io**
 
 After the download completes, open the file to start VoiceChanger. There is no long setup wizard and no account creation required. The application opens straight to its main control panel, ready for you to select a voice.
 
